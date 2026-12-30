@@ -2,8 +2,6 @@
 
 C++ library for learning tensors, reverse-mode autograd, and a few classical models.
 
-This is not a transformer, and nothing here is distributed. The C++ namespace is still `tiny_transformer` because that was the original goal. The code that exists is below.
-
 ## What is implemented
 
 - N-dimensional tensors: broadcasting, matmul, reshape, transpose, sigmoid, relu, softmax
